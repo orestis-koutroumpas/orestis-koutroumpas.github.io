@@ -112,6 +112,7 @@ nav ul li a:hover {
 
 @media (max-width: 768px) {
   header {
+    position: static; /* on phones the menu wraps to 2-3 rows, so let it scroll away */
     flex-direction: column;
     align-items: flex-start;
     padding: 1rem 1.25rem;
@@ -143,7 +144,7 @@ section {
 }
 
 @media (max-width: 768px) {
-  section { scroll-margin-top: 8rem; }
+  section { scroll-margin-top: 1rem; } /* header is not sticky on phones */
 }
 
 @keyframes fadeUp {
