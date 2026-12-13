@@ -3,21 +3,21 @@
    ========================= */
 
 :root {
-  --bg-base:        #0d1117;
-  --bg-surface:     #131c2b;
-  --bg-card:        #182030;
-  --bg-card-hover:  #1e2a40;
-  --border:         #243047;
-  --border-subtle:  #1a2438;
+  --bg-base:        #000000;
+  --bg-surface:     #0a0a0a;
+  --bg-card:        #111111;
+  --bg-card-hover:  #181818;
+  --border:         #262626;
+  --border-subtle:  #1a1a1a;
 
-  --accent:         #4f8ef7;
-  --accent-dim:     #2a4a7f;
-  --accent-glow:    rgba(79, 142, 247, 0.15);
+  --accent:         #22d3ee;
+  --accent-dim:     #155e6b;
+  --accent-glow:    rgba(34, 211, 238, 0.10);
 
-  --text-primary:   #e8edf5;
-  --text-secondary: #8fa3c0;
-  --text-muted:     #8093b0;
-  --text-link:      #6aa3f8;
+  --text-primary:   #f2f2f2;
+  --text-secondary: #a8a8a8;
+  --text-muted:     #8c8c8c;
+  --text-link:      #67e8f9;
 
   --radius-sm:  6px;
   --radius-md:  12px;
@@ -51,8 +51,6 @@ body {
   line-height: 1.7;
   font-size: 15px;
   -webkit-font-smoothing: antialiased;
-  background-image:
-    radial-gradient(ellipse 80% 40% at 50% -10%, rgba(79,142,247,0.07) 0%, transparent 70%);
 }
 
 main {
@@ -64,7 +62,7 @@ main {
    HEADER & NAVIGATION
    ========================= */
 header {
-  background-color: rgba(13, 17, 23, 0.85);
+  background-color: rgba(0, 0, 0, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-subtle);
