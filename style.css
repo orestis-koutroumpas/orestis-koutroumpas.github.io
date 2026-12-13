@@ -86,10 +86,6 @@ header h1 {
   white-space: nowrap;
 }
 
-header h1 span {
-  color: var(--accent);
-}
-
 nav ul {
   display: flex;
   justify-content: flex-end;
@@ -457,12 +453,6 @@ h2::after {
 /* =========================
    PROJECTS — one per row, image left
    ========================= */
-.projects-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
 .project-card {
   display: flex;
   flex-direction: row;
@@ -567,12 +557,6 @@ h2::after {
 /* =========================
    VOLUNTEERING — image left
    ========================= */
-.volunteering-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
 .volunteer-card {
   display: flex;
   flex-direction: row;
