@@ -632,3 +632,35 @@ footer {
   font-size: 0.8rem;
   font-family: 'DM Mono', monospace;
 }
+
+/* =========================
+   ACCESSIBILITY
+   ========================= */
+
+/* Visible outline when moving through links with the keyboard (Tab).
+   :focus-visible keeps it hidden for mouse clicks. */
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+/* Skip animations for people who turned motion off in their system settings. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  section {
+    animation: none;
+  }
+
+  .project-card:hover .project-img-wrap img,
+  .volunteer-card:hover .volunteer-img-wrap img {
+    transform: none;
+  }
+
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
