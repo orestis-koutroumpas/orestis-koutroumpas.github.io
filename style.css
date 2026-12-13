@@ -1,7 +1,6 @@
 /* =========================
    IMPORTS & VARIABLES
    ========================= */
-@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap');
 
 :root {
   --bg-base:        #0d1117;
@@ -144,6 +143,11 @@ section {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-card);
   animation: fadeUp 0.4s ease both;
+  scroll-margin-top: 5rem; /* keep titles below the sticky header */
+}
+
+@media (max-width: 768px) {
+  section { scroll-margin-top: 8rem; }
 }
 
 @keyframes fadeUp {
