@@ -19,7 +19,9 @@
         <li><a href="#about">About</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#publications">Publications</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#activities">Activities</a></li>
       </ul>
@@ -34,12 +36,12 @@
       <div class="about-layout">
         <div class="about-bio">
           <p>
-            Electrical and Computer Engineering graduate with hands-on industry experience in AI/ML
-            engineering and data science, including production-grade NLP and LLM systems at Accenture
-            and real estate AVM development at Homli. Strong foundations in machine learning, and
-            software engineering, complemented by a diploma thesis on biometric authentication using
-            eye-tracking data. Passionate about the intersection of quantum theory and artificial
-            intelligence, and eager to deepen expertise through advanced postgraduate research.
+            AI/ML Engineer at Accenture and MSc student in Artificial Intelligence at NCSR Demokritos,
+            with a background in Electrical and Computer Engineering. Hands-on experience building LLM
+            applications for the banking sector on Databricks, including a RAG application built with
+            the Claude SDK and multiple Natural Language to SQL assistants. Strong foundations in
+            artificial intelligence, machine learning, and software engineering, complemented by a
+            journal paper on gaze-based biometric authentication currently under review at IEEE Access.
           </p>
         </div>
         <div class="about-photo-wrap">
@@ -53,7 +55,6 @@
       <h2>Contact Me</h2>
       <div class="contact-grid">
         <div class="contact-card">
-          <p><span class="contact-label">Email</span><a href="mailto:o.koutroubas@gmail.com">o.koutroubas@gmail.com</a></p>
           <p><span class="contact-label">GitHub</span><a href="https://github.com/orestis-koutroumpas" target="_blank" rel="noopener">github.com/orestis-koutroumpas</a></p>
           <p><span class="contact-label">LinkedIn</span><a href="https://linkedin.com/in/orestis-koutroumpas-7270b9248" target="_blank" rel="noopener">linkedin.com/in/orestis-koutroumpas</a></p>
         </div>
@@ -64,6 +65,32 @@
     <section id="education">
       <h2>Education</h2>
       <div class="education-grid">
+        <div class="education-card entry-card">
+          <div class="entry-logo-wrap">
+            <img class="entry-logo" src="img/logos/ncsr.webp" alt="NCSR Demokritos logo" width="52" height="52">
+          </div>
+          <div class="entry-body">
+            <h3>MSc in Artificial Intelligence</h3>
+            <h4>NCSR Demokritos</h4>
+            <div class="entry-meta">
+              <span class="entry-location">Athens, Greece</span>
+              <span class="date-tag">Oct 2026 – Present</span>
+            </div>
+            <div class="coursework">
+              <span class="coursework-label">Relevant Coursework</span>
+              <ul class="coursework-pills">
+                <li>Multiagent Systems</li>
+                <li>AI Applications</li>
+                <li>Natural Language Processing</li>
+                <li>Deep Learning</li>
+                <li>Machine Learning</li>
+                <li>Robotics</li>
+                <li>Ethics in AI</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
         <div class="education-card entry-card">
           <div class="entry-logo-wrap">
             <img class="entry-logo" src="img/logos/upatras.webp" alt="University of Patras logo" width="52" height="52">
@@ -79,10 +106,10 @@
             <div class="coursework">
               <span class="coursework-label">Relevant Coursework</span>
               <ul class="coursework-pills">
-                <li>Quantum Computing</li>
-                <li>Quantum Electronics</li>
                 <li>Artificial Intelligence</li>
                 <li>Machine Learning</li>
+                <li>Quantum Computers</li>
+                <li>Quantum Electronics</li>
                 <li>Signal Processing</li>
                 <li>Algorithms &amp; Data Structures</li>
                 <li>Linear Algebra</li>
@@ -112,8 +139,9 @@
               <span class="date-tag">Dec 2025 – Present</span>
             </div>
             <ul>
-              <li>Developing an enterprise-grade Natural Language to SQL AI assistant for banking users on the Databricks platform, enabling non-technical stakeholders to query large-scale financial datasets in natural language.</li>
-              <li>Collaborating with data engineers and business stakeholders to integrate the solution into production-grade analytics workflows, ensuring reliability and scalability.</li>
+              <li>Developing a Retrieval-Augmented Generation (RAG) application for banking users on Databricks using Python and the Claude SDK.</li>
+              <li>Developed multiple Natural Language to SQL AI assistants deployed in production on Databricks, enabling non-technical stakeholders to query large-scale financial datasets without writing SQL.</li>
+              <li>Working with state-of-the-art AI tooling (Claude SDK, Claude Code) and collaborating closely with cross-functional teams and business stakeholders.</li>
             </ul>
           </div>
         </div>
@@ -157,6 +185,32 @@
           </div>
         </div>
 
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <div class="publications-grid">
+        <div class="publication-card entry-card">
+          <div class="entry-logo-wrap">
+            <img class="entry-logo" src="img/logos/ieee.webp" alt="IEEE Access logo" width="52" height="52" loading="lazy">
+          </div>
+          <div class="entry-body">
+            <h3>Gaze-based Biometrics for Multifactor Authentication: How many enrollment trials are enough for reliable Impostor Rejection</h3>
+            <h4><em>IEEE Access</em></h4>
+            <div class="entry-meta">
+              <span class="entry-location">Journal article</span>
+              <span class="date-tag">Under Review</span>
+            </div>
+            <ul>
+              <li><em>Based on my Diploma Thesis</em>: Developed a biometric authentication framework leveraging eye-tracking data as a continuous, passive secondary security layer to complement knowledge-based authentication schemes.</li>
+              <li>Engineered feature extraction pipelines from raw gaze data and trained machine learning models, achieving a mean Equal Error Rate (EER) of 4.22% using only 15% of the available training data, demonstrating high data efficiency.</li>
+            </ul>
+            <p class="publication-links"><a href="https://github.com/orestis-koutroumpas/eye-tracking-authentication" target="_blank" rel="noopener">Code on GitHub</a></p>
+            <!-- Add once published: <a href="https://doi.org/..." target="_blank" rel="noopener">Read the paper</a> -->
+          </div>
+        </div>
       </div>
     </section>
 
@@ -237,6 +291,42 @@
       <p class="more-projects"><a href="https://github.com/orestis-koutroumpas?tab=repositories" target="_blank" rel="noopener">More projects on GitHub →</a></p>
     </section>
 
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="certifications-grid">
+
+        <div class="certification-card entry-card">
+          <div class="entry-logo-wrap">
+            <img class="entry-logo" src="img/certifications/databricks.webp" alt="Databricks Certified Generative AI Engineer Associate badge" width="52" height="52" loading="lazy">
+          </div>
+          <div class="entry-body">
+            <h3>Databricks Certified Generative AI Engineer Associate</h3>
+            <h4>Databricks</h4>
+            <div class="entry-meta">
+              <span class="entry-location">Issued May 2026</span>
+              <span class="date-tag">Valid until May 2028</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="certification-card entry-card">
+          <div class="entry-logo-wrap">
+            <img class="entry-logo" src="img/certifications/claude.webp" alt="Claude Certified Architect – Foundations badge" width="52" height="52" loading="lazy">
+          </div>
+          <div class="entry-body">
+            <h3>Claude Certified Architect – Foundations</h3>
+            <h4>Anthropic</h4>
+            <div class="entry-meta">
+              <span class="entry-location">Issued Oct 2026</span>
+              <span class="date-tag">Valid until Oct 2027</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
     <!-- SKILLS -->
     <section id="skills">
       <h2>Skills</h2>
@@ -278,12 +368,23 @@
       <div class="volunteering-grid">
 
         <div class="volunteer-card">
+          <div class="volunteer-img-wrap"><img src="img/volunteering/tuc-space-summer-school.webp" alt="TUC Space Summer School 2026" width="120" height="84" loading="lazy"></div>
+          <div class="volunteer-content">
+            <h3>TUC Space Summer School 2026</h3>
+            <h4>Participant · Onsite · Jul 2026</h4>
+            <ul>
+              <li>Attended nine days of expert lectures and hands-on workshops on space engineering, Earth observation, space robotics, space mining, and space law.</li>
+              <li>Networked with students, researchers, and space-industry professionals from around the world at the school's first international edition.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="volunteer-card">
           <div class="volunteer-img-wrap"><img src="img/volunteering/nlp-summer-school.webp" alt="Athens NLP Summer School" width="120" height="84" loading="lazy"></div>
           <div class="volunteer-content">
             <h3>Athens NLP 2025 Summer School</h3>
             <h4>Participant · Onsite · Sep 2025</h4>
             <ul>
-              <li>Selected participant in a summer school on Natural Language Processing and artificial intelligence.</li>
               <li>Explored advanced topics including deep learning for NLP, large language models, and recent research.</li>
               <li>Collaborated and networked with an international cohort of students and researchers.</li>
             </ul>
