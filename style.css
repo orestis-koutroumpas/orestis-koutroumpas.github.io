@@ -242,8 +242,8 @@ h2::after {
   font-size: 0.9rem;
   color: var(--text-secondary);
   display: flex;
-  align-items: left;
-  justify-content: left;
+  align-items: baseline;
+  justify-content: flex-start;
   gap: 0.6rem;
 }
 
